@@ -152,6 +152,19 @@
       "total": 494,
       "boardRateMedian": 125,
       "note": "自動収集（freelance-start + freelance-board = 494 件）。ボード単価サンプル 11 件の中央値 125 万円"
+    },
+    {
+      "date": "2026-11-30",
+      "manual": false,
+      "sources": {
+        "freelance-start": 254,
+        "freelance-board": 296
+      },
+      "freelanceStart": 254,
+      "freelanceBoard": 296,
+      "total": 550,
+      "boardRateMedian": 120,
+      "note": "自動収集（freelance-start + freelance-board = 550 件）。ボード単価サンプル 11 件の中央値 120 万円"
     }
   ]
 }
