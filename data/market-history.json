@@ -205,6 +205,19 @@
       "total": 699,
       "boardRateMedian": 102,
       "note": "自動収集（freelance-start + freelance-board + levtech = 699 件）。ボード単価サンプル 60 件の中央値 102 万円"
+    },
+    {
+      "date": "2026-12-28",
+      "manual": false,
+      "sources": {
+        "freelance-start": 339,
+        "freelance-board": 382
+      },
+      "freelanceStart": 339,
+      "freelanceBoard": 382,
+      "total": 721,
+      "boardRateMedian": 100,
+      "note": "自動収集（freelance-start + freelance-board = 721 件）。ボード単価サンプル 56 件の中央値 100 万円"
     }
   ]
 }
